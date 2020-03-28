@@ -7,3 +7,6 @@
 * http://erikdemaine.org/papers/OrigamiSimulator_Origami7/paper.pdf 
 * https://github.com/robbykraft/Origami
 * http://origamieditor3d.sourceforge.net/userguide/en/index.html
+* https://src.acm.org/binaries/content/assets/src/2013/hugoakitaya.pdf
+* https://github.com/oripa/oripa
+* https://langorigami.com/article/computational-origami/
