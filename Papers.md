@@ -10,3 +10,9 @@
 * https://src.acm.org/binaries/content/assets/src/2013/hugoakitaya.pdf
 * https://github.com/oripa/oripa
 * https://langorigami.com/article/computational-origami/
+
+Papierki czytane do konstrukcji magicznego "układu równań"
+* https://paulino.ce.gatech.edu/conferences/papers/16Liu_merlin.pdf - jakiś matlabowy co modeluje to
+* https://tsg.ne.jp/TT/cg/TachiFreeformOrigami2010.pdf - Freeform origami też to robi
+* http://www2.eng.cam.ac.uk/~sdg/preprint/5OSME.pdf - jeszcze jedno na temat równań foldów
+* http://www.amandaghassaei.com/files/projects/origami_simulator/FastInteractiveOrigamiSimGPU.pdf - Origami simulator zamiast wyliczać wszystko na raz, dyskretyzuje proces na małe kroki dt, dzięki czemu może być real-time (i jeszcze GPU używa, bo to heavy jednak jest) 
