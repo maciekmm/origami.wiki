@@ -11,3 +11,9 @@
 | Frame class| Description |
 | -------- | ----------- |
 | origuide:steady_state | Describes a [steady state](./Nomenclature#steady-state) |
+
+## File classes
+
+| File class| Description |
+| -------- | ----------- |
+| origuide:guide | Used for identification of origuide guides |
