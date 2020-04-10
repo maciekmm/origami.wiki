@@ -10,4 +10,4 @@
 
 | Frame class| Description |
 | -------- | ----------- |
-| origuide:steady_state | Describes a [steady state](./Nomenclature.md#Steady_State) |
+| origuide:steady_state | Describes a [steady state](./Nomenclature#steady-state) |
