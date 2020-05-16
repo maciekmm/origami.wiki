@@ -16,3 +16,9 @@ Papierki czytane do konstrukcji magicznego "układu równań"
 * https://tsg.ne.jp/TT/cg/TachiFreeformOrigami2010.pdf - Freeform origami też to robi
 * http://www2.eng.cam.ac.uk/~sdg/preprint/5OSME.pdf - jeszcze jedno na temat równań foldów
 * http://www.amandaghassaei.com/files/projects/origami_simulator/FastInteractiveOrigamiSimGPU.pdf - Origami simulator zamiast wyliczać wszystko na raz, dyskretyzuje proces na małe kroki dt, dzięki czemu może być real-time (i jeszcze GPU używa, bo to heavy jednak jest) 
+
+
+Więcej resourców użytych:
+* https://www.researchgate.net/post/What_is_numerical_damping
+* http://web.mit.edu/kjb/www/Principal_Publications/On_a_Composite_Implicit_Time_Integration_Procedure_for_Nonlinear_Dynamics.pdf
+* http://web.mit.edu/kjb/www/Principal_Publications/Insight_into_an_implicit_time_integration_scheme_for_structural_dynamics.pdf
