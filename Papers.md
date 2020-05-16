@@ -19,6 +19,10 @@ Papierki czytane do konstrukcji magicznego "układu równań"
 
 
 Więcej resourców użytych:
+O kątach w 3D
+* https://stackoverflow.com/questions/5188561/signed-angle-between-two-3d-vectors-with-same-origin-within-the-same-plane
+
+O numerical dumpingu
 * https://www.researchgate.net/post/What_is_numerical_damping
 * http://web.mit.edu/kjb/www/Principal_Publications/On_a_Composite_Implicit_Time_Integration_Procedure_for_Nonlinear_Dynamics.pdf
 * http://web.mit.edu/kjb/www/Principal_Publications/Insight_into_an_implicit_time_integration_scheme_for_structural_dynamics.pdf
