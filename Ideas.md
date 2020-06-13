@@ -17,3 +17,6 @@ faces (we don't need / should not play with nested geometries)
 reverse of responsibility, but the edge could have faces its adjacent to saved, and then when its assignment
 changes, it can notify the geometry about it.
 
+# SOLVER
+
+* Using **Verlet integration** to improve numerical stability: https://en.wikipedia.org/wiki/Verlet_integration
