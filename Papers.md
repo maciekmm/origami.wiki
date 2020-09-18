@@ -26,3 +26,6 @@ O numerical dumpingu
 * https://www.researchgate.net/post/What_is_numerical_damping
 * http://web.mit.edu/kjb/www/Principal_Publications/On_a_Composite_Implicit_Time_Integration_Procedure_for_Nonlinear_Dynamics.pdf
 * http://web.mit.edu/kjb/www/Principal_Publications/Insight_into_an_implicit_time_integration_scheme_for_structural_dynamics.pdf
+
+O wykrywaniu kolizji:
+* https://www.researchgate.net/publication/236611862_Surface_Collision_Detection_with_the_Overlapping_Bounding_Box_between_Virtual_Prototype_Models
