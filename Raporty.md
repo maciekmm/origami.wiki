@@ -1,0 +1,17 @@
+# 05.10.2020 - 09.10.2020
+
+### Done:
+
+* added configuration files to be able to deploy backend both locally and on the production server (using `docker` and `docker-compose`)
+
+### In progress:
+
+* setting guides as liked by the user
+* setting guides as solved by the user
+* frontend for community part of the project
+* collision detection and prevention research
+
+
+**Live deployment:** https://origami.wtf/
+
+**Repository:** https://github.com/maciekmm/origami
