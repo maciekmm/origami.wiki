@@ -1,3 +1,20 @@
+# 11.10.2020 - 16.10.2020
+
+### Done:
+
+* setting guides as liked by the user
+* setting guides as solved by the user
+
+### In progress:
+
+* frontend for community part of the project
+* collision detection and prevention research
+
+
+**Live deployment:** https://origami.wtf/
+
+**Repository:** https://github.com/maciekmm/origami
+
 # 05.10.2020 - 09.10.2020
 
 ### Done:
