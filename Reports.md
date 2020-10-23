@@ -3,7 +3,7 @@
 ### Done:
 
 * support for 2D crease patterns [#96]
-* Additional fields in JWT [#97]
+* additional fields in JWT [#97]
 * model bounding box normalization [#98]
 
 ### In progress:
