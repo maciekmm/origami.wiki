@@ -1,3 +1,16 @@
+# 19.10.2020 - 23.10.2020
+
+### Done:
+
+* support for 2D crease patterns [#96]
+* Additional fields in JWT [#97]
+* model bounding box normalization [#98]
+
+### In progress:
+
+* frontend for the community part of the project (nearing completion)
+* collision detection and prevention research
+
 # 12.10.2020 - 16.10.2020
 
 ### Done:
