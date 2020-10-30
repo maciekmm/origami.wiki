@@ -1,3 +1,23 @@
+# 26.10.2020 - 30.10.2020
+
+### Done:
+
+* frontend for community part of the project
+* 2D crease pattern handling
+
+### In progress:
+
+* collision detection and prevention research
+* changes in edge display logic
+* frontend coordinate normalization
+* folding stiffness fine-tuning
+* deployment of backend
+
+**Live deployment:** https://origami.wtf/
+
+**Repository:** https://github.com/maciekmm/origami
+
+
 # 19.10.2020 - 23.10.2020
 
 ### Done:
