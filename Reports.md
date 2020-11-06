@@ -1,3 +1,24 @@
+# 2.11.2020 - 6.11.2020
+
+### Done:
+
+* frontend coordinate normalization
+* changes in edge display logic
+* triangulation improvements
+* crease multi-select in guide creation mode
+* 2D crease pattern support on the frontend side
+
+### In progress:
+
+* collision detection and prevention research
+* deployment of backend
+* folding stiffness fine-tuning
+
+**Live deployment:** https://origami.wtf/
+
+**Repository:** https://github.com/maciekmm/origami
+
+
 # 26.10.2020 - 30.10.2020
 
 ### Done:
