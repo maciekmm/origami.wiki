@@ -1,3 +1,20 @@
+# 9.11.2020 - 13.11.2020
+
+### Done:
+
+* folding stiffness fine-tuning
+* editing and deleting guides
+* bugfixes
+
+### In progress:
+
+* collision detection and prevention research
+* deployment of backend
+
+**Live deployment:** https://origami.wtf/
+
+**Repository:** https://github.com/maciekmm/origami
+
 # 2.11.2020 - 6.11.2020
 
 ### Done:
