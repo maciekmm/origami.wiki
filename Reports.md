@@ -1,3 +1,18 @@
+# 16.11.2020 - 20.11.2020
+
+### Done:
+
+* backend deployment
+
+### In progress:
+
+* thesis
+
+
+**Live deployment:** https://origami.wtf/
+
+**Repository:** https://github.com/maciekmm/origami
+
 # 9.11.2020 - 13.11.2020
 
 ### Done:
