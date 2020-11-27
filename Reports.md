@@ -1,3 +1,13 @@
+# 23.11.2020 - 27.11.2020
+
+### Done:
+
+* thesis chapter 3, paragraphs 3.2, 3.3
+
+### In progress:
+
+* thesis chapter 3
+
 # 16.11.2020 - 20.11.2020
 
 ### Done:
